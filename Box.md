@@ -6,9 +6,9 @@
 
 # Properties
 > extends `React.HTMLProps<HTMLDivElement>`
-* **`margin`**: optional `Offset`
-* **`padding`**: optional `Offset`
-* **`tagName`**: optional `keyof JSX.IntrinsicElements`
+* **`margin`**: optional `Offset` (default `ZERO_MARGIN`)
+* **`padding`**: optional `Offset` (default `PADDING`)
+* **`tagName`**: optional `keyof JSX.IntrinsicElements` (default `'div'`)
 
 ***
 
