@@ -14,5 +14,6 @@ If you have some buttons in one place - you should wrap them into <ButtonContain
 
 
 # History
+### 1. Angry Acromantula
 * **`1.0.0`**
   - Component released
