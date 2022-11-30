@@ -27,6 +27,11 @@ Button component support separation by role:
 | **`dropdown`**  | `ContextMenuType`  | `[]`  | If this prop is set then the context menu will be showed when clicked |
 | **`isIcon`**  | `boolean`  | `false`  | The property indicates that the button contains only one icon. It changes the style of the button. You cannot use this prop with `leftIcon` or `rightIcon` |
 
+# Callbacks
+> extends Omit<React.HTMLProps<HTMLButtonElement>, 'style' | 'target' | 'size'>
+
+You can use default `onClick`, `onFocus`, `onBlur` callback from `React.HTMLProps<HTMLButtonElement>`
+
 # History
 * **`1.0.0`**
   - Component released
