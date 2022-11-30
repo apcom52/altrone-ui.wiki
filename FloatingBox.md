@@ -16,7 +16,7 @@ This component is required for pop-up elements: tooltips, dropdowns, popup eleme
 | **`maxHeight`** | | `number` or `string`  | `auto`  | Maximal height of `FloatingBox`. If content doesn't fit then scrollbar appears. |
 | **`useParentRef`** | | `boolean`  | `false`  | If this prop is enabled then `FloatingBox` will place as child of `.altrone` element or `document.body` |
 | **`preventClose`** | | `(e: MouseEvent) => boolean`  | `undefined`  | If the callback returns `true`, then the click prevents the popup from closing |
-| **`mobileBehaviour`** | | `FloatingBoxMobileBehaviour`  | `FloatingBoxMobileBehaviour.default`  | Behavior for mobile devices. Possible variants: `default` or `modal`. |
+| **`mobileBehaviour`** | | `FloatingBoxMobileBehaviour`  | `default`  | Behavior for mobile devices. Possible variants: `default` or `modal`. |
 
 # Callbacks
 > extends PropsWithChildren
@@ -26,5 +26,7 @@ This component is required for pop-up elements: tooltips, dropdowns, popup eleme
 | **`onClose`** | ✅ | `() => void` | Callback when user clicks outside `FloatingBox` or when `preventClose` returns `false` |
 
 # History
+
+### 1. Angry Acromantula
 * **`1.0.0`**
   - Component released
