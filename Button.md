@@ -15,7 +15,7 @@ Button component support separation by role:
 
 | Property name  | Type  | Default  | Description |
 |---|---|---|---|
-| **`children`**🚩  | `Children`  | `null`  | Button content  |
+| **`children`*** | `Children`  | `null`  | Button content  |
 | **`role`**  | `Role`  | `Role.default`  | Button role     |
 | **`variant`**  | `ButtonVariant`  | `ButtonVariant.default`  | Style of button. Possible variants: `default`, `borders`, `transparent`, `text`  |
 | **`href`**  | `string`  | `undefined`  | Transform button into link with this link  |
