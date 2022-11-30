@@ -33,5 +33,6 @@ Button component support separation by role:
 You can use default `onClick`, `onFocus`, `onBlur` callback from `React.HTMLProps<HTMLButtonElement>`
 
 # History
+### 1. Angry Acromantula
 * **`1.0.0`**
   - Component released
