@@ -12,7 +12,7 @@ Altrone has a plenty of global CSS variables which are use by all components. Yo
 # Accent and Role colors
 * `--accent`
 * `--accentFocus`
-* `--accentHover`: #333345
+* `--accentHover`
 * `--accentBorderColor`
 * `--success`
 * `--successHighlight`
